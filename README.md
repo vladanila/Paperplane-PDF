@@ -49,4 +49,4 @@ Paperplane is a static app: PDF content is read and edited in the browser, and t
 
 ## Project structure
 
-`index.html` contains the interface and editor. `pages.js` provides page tools, while `redaction.js` handles flattened redaction export. `theme.css` and `theme.js` control appearance; `favicon.svg` is the brandmark.
+`index.html` contains the interface and editor. `pages.js` provides page tools, while `redaction.js` handles flattened redaction export. `theme.css` and `theme.js` control appearance; `favicon.svg` is the brandmark. `icons.js` adds inline button icons.
